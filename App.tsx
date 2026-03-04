@@ -1,20 +1,46 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { useEffect } from "react";
+import {
+  NavigationContainer,
+  DarkTheme,
+  DefaultTheme,
+} from "@react-navigation/native";
+import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import PharesStack from "./src/navigation/PharesStack";
+import CollectionScreen from "./src/screens/CollectionScreen";
+import { initDB } from "./src/database";
+import { ThemeProvider, useTheme } from "./src/context/ThemeContext";
 
-export default function App() {
+const Tab = createBottomTabNavigator();
+const AnthraciteTheme = {
+  ...DarkTheme,
+  colors: {
+    ...DarkTheme.colors,
+    background: "#2c2c2e",
+    card: "#3a3a3c",
+    border: "#48484a",
+  },
+};
+function AppNavigator() {
+  const { isDark } = useTheme();
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer theme={isDark ? AnthraciteTheme : DefaultTheme}>
+      <Tab.Navigator>
+        <Tab.Screen name="Pharédex" component={PharesStack} />
+        <Tab.Screen name="Collection" component={CollectionScreen} />
+      </Tab.Navigator>
+    </NavigationContainer>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default function App() {
+  useEffect(() => {
+    initDB();
+  }, []);
+
+  return (
+    <ThemeProvider>
+      <AppNavigator />
+    </ThemeProvider>
+  );
+}
