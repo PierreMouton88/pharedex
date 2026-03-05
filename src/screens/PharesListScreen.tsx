@@ -10,13 +10,13 @@ import { useNavigation } from "@react-navigation/native";
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { PharesStackParamList, Phare } from "../types";
 import phares from "../data/phares.json";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef } from "react";
 import { useFocusEffect } from "@react-navigation/native";
 import { getCaptures } from "../database";
 import { Capture } from "../types";
 import { useTheme } from "../context/ThemeContext";
-import { Image } from 'expo-image';
-
+import { Image } from "expo-image";
+import { Audio } from "expo-av";
 
 type Nav = NativeStackNavigationProp<PharesStackParamList, "PharesList">;
 
@@ -26,8 +26,25 @@ const CARD_SIZE = width / 3;
 export default function PharesListScreen() {
   const navigation = useNavigation<Nav>();
   const [capturedIds, setCapturedIds] = useState<Set<string>>(new Set());
-  const { isDark, toggleTheme } = useTheme();
+  const { isDark } = useTheme();
+  const soundRef = useRef<Audio.Sound | null>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
 
+  const toggleMusique = async () => {
+    if (isPlaying) {
+      await soundRef.current?.stopAsync();
+      await soundRef.current?.unloadAsync();
+      soundRef.current = null;
+      setIsPlaying(false);
+    } else {
+      const { sound } = await Audio.Sound.createAsync(
+        require("../../assets/pokerap.mp3"),
+      );
+      soundRef.current = sound;
+      setIsPlaying(true);
+      await sound.playAsync();
+    }
+  };
   useFocusEffect(
     useCallback(() => {
       getCaptures().then((captures) => {
@@ -45,8 +62,8 @@ export default function PharesListScreen() {
           <Text style={[styles.compteur, { color: isDark ? "#ccc" : "#555" }]}>
             {capturedIds.size} / {phares.length} capturés
           </Text>
-          <TouchableOpacity onPress={toggleTheme}>
-            <Text style={styles.toggle}>{isDark ? "☀️" : "🌙"}</Text>
+          <TouchableOpacity onPress={toggleMusique}>
+            <Text style={styles.musique}>{isPlaying ? "⏹" : "🎵"}</Text>
           </TouchableOpacity>
         </View>
       }
@@ -115,12 +132,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
   },
-  toggle: {
-    fontSize: 20,
-  },
   compteur: {
     fontSize: 14,
     color: "#555",
     fontWeight: "600",
   },
+  musique: {
+  fontSize: 24,
+},
 });

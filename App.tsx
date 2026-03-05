@@ -10,6 +10,7 @@ import CollectionScreen from "./src/screens/CollectionScreen";
 import { initDB } from "./src/database";
 import { ThemeProvider, useTheme } from "./src/context/ThemeContext";
 import { Ionicons } from "@expo/vector-icons";
+import ParametresScreen from "./src/screens/ParametresScreen";
 
 const Tab = createBottomTabNavigator();
 const AnthraciteTheme = {
@@ -42,6 +43,15 @@ function AppNavigator() {
           options={{
             tabBarIcon: ({ color, size }) => (
               <Ionicons name="images" size={size} color={color} />
+            ),
+          }}
+        />
+        <Tab.Screen
+          name="Paramètres"
+          component={ParametresScreen}
+          options={{
+            tabBarIcon: ({ color, size }) => (
+              <Ionicons name="settings-outline" size={size} color={color} />
             ),
           }}
         />
