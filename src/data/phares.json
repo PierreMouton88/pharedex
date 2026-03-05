@@ -8,7 +8,7 @@
     "description": "Phare mythique isolé en mer d'Iroise.",
     "latitude": 48.065,
     "longitude": -4.799,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ar-Men_Lighthouse.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Phare_Ar-Men_2.JPG/500px-Phare_Ar-Men_2.JPG"
   },
   {
     "id": "la-jument",
@@ -19,7 +19,7 @@
     "description": "Rendu célèbre par une photo en pleine tempête.",
     "latitude": 48.417,
     "longitude": -5.123,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_la_Jument.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ouessant_-_Faro_della_Jument.JPG/500px-Ouessant_-_Faro_della_Jument.JPG"
   },
   {
     "id": "ile-vierge",
@@ -30,7 +30,7 @@
     "description": "Le plus haut phare d'Europe en pierre.",
     "latitude": 48.633,
     "longitude": -4.57,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_l%27%C3%8Ele_Vierge.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Phare_de_l%27%C3%8Ele_Vierge.jpg/500px-Phare_de_l%27%C3%8Ele_Vierge.jpg"
   },
   {
     "id": "kereon",
@@ -41,7 +41,7 @@
     "description": "Construit sur le récif du Fromveur.",
     "latitude": 48.41,
     "longitude": -5.05,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_K%C3%A9r%C3%A9on.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Ouessant_-_Faro_di_K%C3%A9reon.JPG/500px-Ouessant_-_Faro_di_K%C3%A9reon.JPG"
   },
   {
     "id": "eckmuhl",
@@ -52,7 +52,7 @@
     "description": "Symbole du pays Bigouden.",
     "latitude": 47.797,
     "longitude": -4.375,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_d%27Eckm%C3%BChl.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Phare_d%27Eckm%C3%BChl.jpg/500px-Phare_d%27Eckm%C3%BChl.jpg"
   },
   {
     "id": "stiff",
@@ -63,7 +63,7 @@
     "description": "L'un des plus anciens phares bretons.",
     "latitude": 48.458,
     "longitude": -5.064,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Stiff.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Phare_du_Stiff-Ouessant.JPG/500px-Phare_du_Stiff-Ouessant.JPG"
   },
   {
     "id": "nividic",
@@ -74,7 +74,7 @@
     "description": "Premier phare électrifié sans gardien.",
     "latitude": 48.485,
     "longitude": -5.156,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Nividic.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Ouessant_-_Faro_di_Nividic.JPG/500px-Ouessant_-_Faro_di_Nividic.JPG"
   },
   {
     "id": "pierres-noires",
@@ -85,7 +85,7 @@
     "description": "Balisage stratégique de la rade de Brest.",
     "latitude": 48.343,
     "longitude": -4.78,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_des_Pierres_Noires.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Phare_Les_Pierres_Noires.jpg/500px-Phare_Les_Pierres_Noires.jpg"
   },
   {
     "id": "petit-minou",
@@ -96,7 +96,7 @@
     "description": "Surveille le goulet de Brest.",
     "latitude": 48.338,
     "longitude": -4.613,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Petit_Minou.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Phare_du_Petit_Minou.jpg/500px-Phare_du_Petit_Minou.jpg"
   },
   {
     "id": "toulinguet",
@@ -107,7 +107,7 @@
     "description": "À l'extrémité de la presqu'île de Crozon.",
     "latitude": 48.271,
     "longitude": -4.623,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Toulinguet.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Camaret-sur-Mer%2C_phare_du_Toulinguet_Finistere.jpg/500px-Camaret-sur-Mer%2C_phare_du_Toulinguet_Finistere.jpg"
   },
   {
     "id": "trezien",
@@ -118,7 +118,7 @@
     "description": "Guide les navires vers le chenal du Four.",
     "latitude": 48.426,
     "longitude": -4.776,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Tr%C3%A9zien.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Phare_de_Tr%C3%A9zien.jpg/500px-Phare_de_Tr%C3%A9zien.jpg"
   },
   {
     "id": "ile-de-sein",
@@ -129,7 +129,7 @@
     "description": "Reconstruit après la Seconde Guerre mondiale.",
     "latitude": 48.037,
     "longitude": -4.852,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_l%27%C3%8Ele_de_Sein.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ile_de_sein%2C_phare.jpg/500px-Ile_de_sein%2C_phare.jpg"
   },
   {
     "id": "mean-ruz",
@@ -140,7 +140,7 @@
     "description": "Reconstruit en granit rose après guerre.",
     "latitude": 48.831,
     "longitude": -3.494,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Mean_Ruz.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Phare_de_Mean_Ruz.jpg/500px-Phare_de_Mean_Ruz.jpg"
   },
   {
     "id": "paon",
@@ -151,7 +151,7 @@
     "description": "Construit sur un chaos rocheux spectaculaire.",
     "latitude": 48.878,
     "longitude": -3.005,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Paon.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Phare_du_Paon_%28%C3%8Ele-de-Br%C3%A9hat%29_%283%29.jpg/500px-Phare_du_Paon_%28%C3%8Ele-de-Br%C3%A9hat%29_%283%29.jpg"
   },
   {
     "id": "heaux-de-brehat",
@@ -162,7 +162,7 @@
     "description": "Phare en mer du XIXe siècle.",
     "latitude": 48.915,
     "longitude": -3.051,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_des_H%C3%A9aux_de_Br%C3%A9hat.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Phare_des_H%C3%A9aux_de_Br%C3%A9hat.jpg/500px-Phare_des_H%C3%A9aux_de_Br%C3%A9hat.jpg"
   },
   {
     "id": "cap-frehel",
@@ -173,7 +173,7 @@
     "description": "Dominant les falaises spectaculaires.",
     "latitude": 48.684,
     "longitude": -2.318,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Cap_Fr%C3%A9hel.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Phare_du_Cap_Fr%C3%A9hel.jpg/500px-Phare_du_Cap_Fr%C3%A9hel.jpg"
   },
   {
     "id": "ploumanach",
@@ -184,7 +184,7 @@
     "description": "Balisage du port de Ploumanac'h.",
     "latitude": 48.837,
     "longitude": -3.492,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Ploumanac%27h.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Phare_de_Ploumanac%27h.jpg/500px-Phare_de_Ploumanac%27h.jpg"
   },
   {
     "id": "grand-jardin",
@@ -195,7 +195,7 @@
     "description": "Au large des remparts de Saint-Malo.",
     "latitude": 48.661,
     "longitude": -2.02,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_du_Grand_Jardin.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Phare_du_Grand_Jardin_%28Saint-Malo%29.jpg/500px-Phare_du_Grand_Jardin_%28Saint-Malo%29.jpg"
   },
   {
     "id": "rimains",
@@ -206,7 +206,7 @@
     "description": "Balisage de la baie du Mont-Saint-Michel.",
     "latitude": 48.69,
     "longitude": -1.848,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_des_Rimains.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Cancale_Ile_des_Rimains_-1.JPG/500px-Cancale_Ile_des_Rimains_-1.JPG"
   },
   {
     "id": "rochebonne",
@@ -217,7 +217,7 @@
     "description": "Phare en mer au large de Saint-Malo.",
     "latitude": 48.65,
     "longitude": -1.95,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Rochebonne.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Saint-Malo%2C_le_phare_de_Rochebonne.jpg/500px-Saint-Malo%2C_le_phare_de_Rochebonne.jpg"
   },
   {
     "id": "balue",
@@ -228,7 +228,7 @@
     "description": "Marque l'entrée du port.",
     "latitude": 48.637,
     "longitude": -2.025,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_la_Balue.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Phare_de_la_balue_A.JPG/500px-Phare_de_la_balue_A.JPG"
   },
   {
     "id": "goulphar",
@@ -239,7 +239,7 @@
     "description": "Dessiné par l'ingénieur Augustin Fresnel.",
     "latitude": 47.294,
     "longitude": -3.218,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Goulphar.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Phare_de_Goulphar.jpg/500px-Phare_de_Goulphar.jpg"
   },
   {
     "id": "pen-men",
@@ -250,7 +250,7 @@
     "description": "Situé sur les falaises occidentales de Groix.",
     "latitude": 47.62,
     "longitude": -3.56,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Pen_Men.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Phare_de_Pen_Men_01.JPG/500px-Phare_de_Pen_Men_01.JPG"
   },
   {
     "id": "kerdonis",
@@ -261,7 +261,7 @@
     "description": "Marque l'entrée du port du Palais.",
     "latitude": 47.35,
     "longitude": -3.15,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_Kerdonis.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Phare_de_Kerdonis.jpg/500px-Phare_de_Kerdonis.jpg"
   },
   {
     "id": "teignouse",
@@ -272,7 +272,7 @@
     "description": "Balisage du passage vers la baie de Quiberon.",
     "latitude": 47.48,
     "longitude": -3.09,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_la_Teignouse.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/La_Teignouse.JPG/500px-La_Teignouse.JPG"
   },
   {
     "id": "birvideaux",
@@ -283,7 +283,7 @@
     "description": "Phare isolé au large de Lorient.",
     "latitude": 47.56,
     "longitude": -3.63,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_des_Birvideaux.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Phare_des_birvideaux.jpg/500px-Phare_des_birvideaux.jpg"
   },
   {
     "id": "pointe-des-chats",
@@ -294,6 +294,6 @@
     "description": "Surveille l'accès à Lorient.",
     "latitude": 47.64,
     "longitude": -3.45,
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phare_de_la_Pointe_des_Chats.jpg?width=400"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Groix-pointe_des-chats.jpg/500px-Groix-pointe_des-chats.jpg"
   }
 ]

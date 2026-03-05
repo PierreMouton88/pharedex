@@ -37,7 +37,9 @@ export default function CameraScreen() {
     try {
       if (!cameraRef.current) return;
 
-const photo = await cameraRef.current.takePictureAsync({ skipProcessing: true });
+      const photo = await cameraRef.current.takePictureAsync({
+        skipProcessing: true,
+      });
       if (!photo) return;
 
       const destination = `${FileSystem.documentDirectory}phare_${phareId}_${Date.now()}.jpg`;
@@ -45,6 +47,7 @@ const photo = await cameraRef.current.takePictureAsync({ skipProcessing: true })
       await FileSystem.copyAsync({ from: photo.uri, to: destination });
       await sauvegarderCapture(phareId, destination);
 
+      await new Promise((resolve) => setTimeout(resolve, 600));
       navigation.goBack();
     } catch (e) {
       Alert.alert("Erreur", String(e));

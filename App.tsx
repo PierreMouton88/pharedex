@@ -9,6 +9,7 @@ import PharesStack from "./src/navigation/PharesStack";
 import CollectionScreen from "./src/screens/CollectionScreen";
 import { initDB } from "./src/database";
 import { ThemeProvider, useTheme } from "./src/context/ThemeContext";
+import { Ionicons } from "@expo/vector-icons";
 
 const Tab = createBottomTabNavigator();
 const AnthraciteTheme = {
@@ -26,8 +27,24 @@ function AppNavigator() {
   return (
     <NavigationContainer theme={isDark ? AnthraciteTheme : DefaultTheme}>
       <Tab.Navigator>
-        <Tab.Screen name="Pharédex" component={PharesStack} />
-        <Tab.Screen name="Collection" component={CollectionScreen} />
+        <Tab.Screen
+          name="Pharédex"
+          component={PharesStack}
+          options={{
+            tabBarIcon: ({ color, size }) => (
+              <Ionicons name="flash" size={size} color={color} />
+            ),
+          }}
+        />
+        <Tab.Screen
+          name="Collection"
+          component={CollectionScreen}
+          options={{
+            tabBarIcon: ({ color, size }) => (
+              <Ionicons name="images" size={size} color={color} />
+            ),
+          }}
+        />
       </Tab.Navigator>
     </NavigationContainer>
   );
